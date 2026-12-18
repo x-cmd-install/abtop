@@ -36,22 +36,22 @@ Total: **17,144** lines of code across **42** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,916 · **Forks**: 353 · **Open issues**: 61 · **Contributors**: 27
+- **Stars**: 3,918 · **Forks**: 353 · **Open issues**: 62 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 86 · **Open PRs**: 18 · **Closed issues**: 36 · **Open issues**: 25 · **Commits**: 487
+- **Releases**: 40 · **Merged PRs**: 86 · **Open PRs**: 18 · **Closed issues**: 36 · **Open issues**: 26 · **Commits**: 487
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 8 | 0 | 4 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 10 | 0 | 8 | 0 |
-| last180d | 2026-06-20 | 6 | 9 | 14 | 3 | 14 | 20 |
-| 360d | 2025-12-22 | 40 | 86 | 18 | 36 | 25 | 355 |
-| last720d | 2024-12-27 | 40 | 86 | 18 | 36 | 25 | 487 |
+| 30d | 2026-11-18 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 8 | 0 | 5 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 10 | 0 | 9 | 0 |
+| last180d | 2026-06-21 | 6 | 9 | 13 | 3 | 15 | 20 |
+| 360d | 2025-12-23 | 40 | 86 | 18 | 36 | 26 | 355 |
+| last720d | 2024-12-28 | 40 | 86 | 18 | 36 | 26 | 487 |
 
 ## Release assets
 
@@ -77,15 +77,6 @@ Total: **17,144** lines of code across **42** files in the top 5 languages.
 | [source.tar.gz](https://github.com/graykode/abtop/releases/download/v0.5.5/source.tar.gz) | 15.0 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/graykode/abtop/releases/download/v0.5.5/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/abtop). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.5.5` | ✅ latest |
-| Nix unstable | `0.5.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for abtop lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `abtop` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for abtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:50:57Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:49:08Z._
