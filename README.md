@@ -36,7 +36,7 @@ Total: **17,144** lines of code across **42** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,918 · **Forks**: 353 · **Open issues**: 62 · **Contributors**: 27
+- **Stars**: 3,918 · **Forks**: 352 · **Open issues**: 62 · **Contributors**: 27
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **17,144** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 8 | 0 | 5 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 10 | 0 | 9 | 0 |
-| last180d | 2026-06-21 | 6 | 9 | 13 | 3 | 15 | 20 |
-| 360d | 2025-12-23 | 40 | 86 | 18 | 36 | 26 | 355 |
-| last720d | 2024-12-28 | 40 | 86 | 18 | 36 | 26 | 487 |
+| 30d | 2026-11-19 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 8 | 0 | 5 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 10 | 0 | 9 | 0 |
+| last180d | 2026-06-22 | 6 | 9 | 13 | 3 | 15 | 20 |
+| 360d | 2025-12-24 | 40 | 86 | 18 | 36 | 26 | 355 |
+| last720d | 2024-12-29 | 40 | 86 | 18 | 36 | 26 | 487 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for abtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:49:08Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:02Z._
