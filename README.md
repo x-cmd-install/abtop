@@ -46,12 +46,12 @@ Total: **17,144** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 7 | 0 | 5 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 10 | 0 | 7 | 0 |
-| last180d | 2026-06-25 | 6 | 9 | 13 | 3 | 14 | 13 |
-| 360d | 2025-12-27 | 40 | 86 | 18 | 36 | 26 | 355 |
-| last720d | 2025-01-01 | 40 | 86 | 18 | 36 | 26 | 487 |
+| 30d | 2026-11-23 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 6 | 0 | 5 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 10 | 0 | 7 | 0 |
+| last180d | 2026-06-26 | 6 | 9 | 13 | 3 | 14 | 13 |
+| 360d | 2025-12-28 | 40 | 86 | 18 | 36 | 26 | 355 |
+| last720d | 2025-01-02 | 40 | 86 | 18 | 36 | 26 | 487 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for abtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:53Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:40:24Z._
