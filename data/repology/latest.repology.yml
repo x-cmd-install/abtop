@@ -1,21 +1,3 @@
-- repo: nix_unstable
-  srcname: abtop
-  visiblename: abtop
-  version: 0.5.5
-  origversion: null
-  status: newest
-  summary: Like htop, but for AI coding agents
-  maintainers:
-    - nixpkgs@brightone.cloud
-  licenses:
-    - MIT
-- repo: homebrew
-  srcname: abtop
-  visiblename: abtop
-  version: 0.5.5
-  origversion: null
-  status: newest
-  summary: Terminal monitor for AI coding agent sessions
 - repo: homebrew
   srcname: abtop
   visiblename: abtop
@@ -35,6 +17,13 @@
     - iamkarlson@aur
   licenses:
     - MIT
+- repo: homebrew
+  srcname: abtop
+  visiblename: abtop
+  version: 0.5.5
+  origversion: null
+  status: newest
+  summary: Terminal monitor for AI coding agent sessions
 - repo: nix_stable_26_11
   srcname: abtop
   visiblename: abtop
@@ -44,5 +33,28 @@
   summary: Like htop, but for AI coding agents
   maintainers:
     - nixpkgs@brightone.cloud
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: abtop
+  visiblename: abtop
+  version: 0.5.5
+  origversion: null
+  status: newest
+  summary: Like htop, but for AI coding agents
+  maintainers:
+    - nixpkgs@brightone.cloud
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: abtop
+  binname: abtop
+  visiblename: abtop
+  version: 0.5.5
+  origversion: 0.5.5-1
+  status: newest
+  summary: AI agent monitor for your terminal
+  maintainers:
+    - iamkarlson@aur
   licenses:
     - MIT
